@@ -2,6 +2,9 @@
 
 A simplified yet robust trading bot for Binance Futures Testnet built with Python. This bot provides a safe environment to test trading strategies without risking real money.
 
+<img width="1920" height="1080" alt="Screenshot (45)" src="https://github.com/user-attachments/assets/d20c823c-6857-477d-9ea8-0ec85250952f" />
+
+
 ## ⚠️ Important Notice
 
 **This bot is designed for educational and testing purposes only. It connects to Binance Futures Testnet where no real money is involved.**
@@ -13,6 +16,9 @@ A simplified yet robust trading bot for Binance Futures Testnet built with Pytho
 - ✅ **Limit Orders**: Set specific price levels for order execution
 - ✅ **Stop-Limit Orders**: Advanced risk management with stop-loss functionality
 - ✅ **OCO Orders**: One-Cancels-Other orders for sophisticated trading strategies
+
+  
+<img width="1920" height="1080" alt="Screenshot (44)" src="https://github.com/user-attachments/assets/ef918305-af7a-4cd3-8ba6-5e0ed93a1c6a" />
 
 ### Additional Features
 - 🔐 **Secure credential management** via environment variables
